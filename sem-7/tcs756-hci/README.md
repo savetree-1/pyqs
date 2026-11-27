@@ -35,7 +35,7 @@
 | Unit | Topic | Status | File |
 |---|---|---|---|
 | Unit 1 | Introduction to HCI, GUI & Web Interfaces | Available | [unit-1-intro-hci-gui.pdf](notes/unit-1-intro-hci-gui.pdf) |
-| Unit 2 | Design Process | *Pending* | — |
-| Unit 3 | Screen Designing | *Pending* | — |
-| Unit 4 | Windows | *Pending* | — |
-| Unit 5 | Software Tools | *Pending* | — |
+| Unit 2 | Design Process (UX/UI Methodology & Planning) | Available | [unit-2-design-process.pdf](notes/unit-2-design-process.pdf) |
+| Unit 3 | Principles of Good Interface & Screen Designing | Available | [unit-3-screen-designing.pdf](notes/unit-3-screen-designing.pdf) |
+| Unit 4 | Windows, Controls, Multimedia & Colors | Available | [unit-4-windows-controls-colors.pdf](notes/unit-4-windows-controls-colors.pdf) |
+| Unit 5 | Software Tools & Interactive Devices | Available | [unit-5-software-tools-devices.pdf](notes/unit-5-software-tools-devices.pdf) |
