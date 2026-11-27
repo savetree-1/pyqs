@@ -26,6 +26,6 @@
 |---|---|---|---|
 | Unit 1 | Foundations of OB, Diversity & Inclusion (NPTEL Lec 1–10 + PYQs) | Available | [unit-1-foundations-diversity.pdf](notes/unit-1-foundations-diversity.pdf) |
 | Unit 2 | Perception, Decision-Making, Emotions & Personality (NPTEL Lec 11–25 + PYQs) | Available | [unit-2-perception-emotions-personality.pdf](notes/unit-2-perception-emotions-personality.pdf) |
-| Unit 3 | Values, Motivation & Workplace Applications | *Pending* | — |
+| Unit 3 | Values, Motivation & Workplace Applications (NPTEL Lec 26–40 + PYQs) | Available | [unit-3-values-motivation-applications.pdf](notes/unit-3-values-motivation-applications.pdf) |
 | Unit 4 | Learning, Creativity, Psychological Capital & Mindfulness | *Pending* | — |
 | Unit 5 | Knowledge Behaviour, Employee Voice & Silence | *Pending* | — |
