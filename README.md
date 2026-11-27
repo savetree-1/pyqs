@@ -45,7 +45,7 @@ Inside each subject folder, resources are organized cleanly into four parts:
 | **TCS704** | Advanced Computer Architecture | [Syllabus](sem-7/tcs704-aca/syllabus.md) | [PYQ Index](sem-7/tcs704-aca/pyq-index.md) | [tcs704-pyqs.pdf](sem-7/tcs704-aca/pyqs/tcs704-pyqs.pdf) | [tcs704-solutions.pdf](sem-7/tcs704-aca/solutions/tcs704-solutions.pdf) | [Units 1–5](sem-7/tcs704-aca/README.md#notes) |
 | **TCS726** | Business Intelligence | [Syllabus](sem-7/tcs726-bi/syllabus.md) | [PYQ Index](sem-7/tcs726-bi/pyq-index.md) | [tcs726-pyqs.pdf](sem-7/tcs726-bi/pyqs/tcs726-pyqs.pdf) | [tcs726-solutions.pdf](sem-7/tcs726-bi/solutions/tcs726-solutions.pdf) | [Units 3–5](sem-7/tcs726-bi/README.md#notes) |
 | **TCS756** | Human-Computer Interaction | [Syllabus](sem-7/tcs756-hci/syllabus.md) | [PYQ Index](sem-7/tcs756-hci/pyq-index.md) | [tcs756-pyqs.pdf](sem-7/tcs756-hci/pyqs/tcs756-pyqs.pdf) | [tcs756-solutions.pdf](sem-7/tcs756-hci/solutions/tcs756-solutions.pdf) | [Unit 1](sem-7/tcs756-hci/README.md#notes) |
-| **TOE701** | Organizational Behaviour | [Syllabus](sem-7/toe701-ob/syllabus.md) | [PYQ Index](sem-7/toe701-ob/pyq-index.md) | [toe701-pyqs.pdf](sem-7/toe701-ob/pyqs/toe701-pyqs.pdf) | *Pending* | [Units 1–4](sem-7/toe701-ob/README.md#notes) |
+| **TOE701** | Organizational Behaviour | [Syllabus](sem-7/toe701-ob/syllabus.md) | [PYQ Index](sem-7/toe701-ob/pyq-index.md) | [toe701-pyqs.pdf](sem-7/toe701-ob/pyqs/toe701-pyqs.pdf) | *Pending* | [Units 1–5](sem-7/toe701-ob/README.md#notes) |
 
 > Official combined curriculum PDF: [sem-7-syllabus.pdf](sem-7/syllabus/sem-7-syllabus.pdf) (bookmarked by subject & unit).
 
