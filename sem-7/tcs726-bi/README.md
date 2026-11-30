@@ -31,8 +31,8 @@
 
 | Unit | Topic | Status | File |
 |---|---|---|---|
-| Unit 1 | Business View of Information Technology | *Pending* | — |
-| Unit 2 | Types of Digital Data | *Pending* | — |
+| Unit 1 | Business View of Information Technology | Available | [unit-1-business-view-it.pdf](notes/unit-1-business-view-it.pdf) |
+| Unit 2 | Types of Digital Data | Available | [unit-2-types-digital-data.pdf](notes/unit-2-types-digital-data.pdf) |
 | Unit 3 | Introduction to OLTP and OLAP | Available | [unit-3-oltp-olap.pdf](notes/unit-3-oltp-olap.pdf) |
 | Unit 4 | BI Framework and Data Warehouse | Available | [unit-4-bi-framework-dw.pdf](notes/unit-4-bi-framework-dw.pdf) |
 | Unit 5 | Performance Management, Reporting & Cloud BI | Available | [unit-5-perf-mgmt-cloud-bi.pdf](notes/unit-5-perf-mgmt-cloud-bi.pdf) |
